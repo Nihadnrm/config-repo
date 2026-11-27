@@ -11,8 +11,11 @@ spring:
     password: ${DB_PASSWORD}
 
   ai:
-   openai:
-     api-key: ${OPENAI_API_KEY}  
+   google:
+     genai:
+      api-key: ${GIMINI_API_KEY}
+      chat:
+       model: gemini-2.5-flash
 
   jpa:
     hibernate:
