@@ -10,6 +10,10 @@ spring:
     username: ${DB_USERNAME}
     password: ${DB_PASSWORD}
 
+  ai:
+   openai:
+     api-key: ${OPENAI_API_KEY}  
+
   jpa:
     hibernate:
       ddl-auto: validate
