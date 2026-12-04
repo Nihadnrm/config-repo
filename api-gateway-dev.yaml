@@ -1,30 +1,28 @@
-server :
-  port : 8010
+server:
+  port: 8010
 
-spring :
-   cloude :
-     gateway :
-       server :
-        webflux :
-         routes :
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: "authentication"
+              uri: "http://localhost:8080"
+              predicates:
+                - "Path=/auth/**"
 
-              - id : "authentication"
-                uri : "http://localhost:8080"
-                predicates : 
-                    "- Path=/auth/**"
+            - id: "amount"
+              uri: "http://localhost:8081"
+              predicates:
+                - "Path=/amount/**"
 
-              - id : "amount"
-                uri : "http://localhost:8081"
-                predicates : 
-                  "- Path=/amount/**"
+            - id: "contact"
+              uri: "http://localhost:8086"
+              predicates:
+                - "Path=/contact/**"
 
-               - id : "contact"
-                uri : "http://localhost:8086"
-                predicates : 
-                  "- Path=/contact/**" 
-
-                - id : "profile"
-                uri : "http://localhost:8085"
-                predicates : 
-                  "- Path=/profile/**"    
-   
+            - id: "profile"
+              uri: "http://localhost:8085"
+              predicates:
+                - "Path=/profile/**"
