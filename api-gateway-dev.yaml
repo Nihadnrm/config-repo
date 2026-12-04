@@ -1,2 +1,14 @@
 server :
   port : 8010
+
+spring :
+   cloude :
+     gateway :
+       server :
+        webflux :
+         routes :
+
+              - id : authentication
+                uri :
+                predicates : 
+   
