@@ -8,7 +8,23 @@ spring :
         webflux :
          routes :
 
-              - id : authentication
-                uri :
+              - id : "authentication"
+                uri : "http://localhost:8080"
                 predicates : 
+                    "- Path=/auth/**"
+
+              - id : "amount"
+                uri : "http://localhost:8081"
+                predicates : 
+                  "- Path=/amount/**"
+
+               - id : "contact"
+                uri : "http://localhost:8086"
+                predicates : 
+                  "- Path=/contact/**" 
+
+                - id : "profile"
+                uri : "http://localhost:8085"
+                predicates : 
+                  "- Path=/profile/**"    
    
