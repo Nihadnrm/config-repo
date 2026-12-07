@@ -25,4 +25,10 @@ spring:
             - id: "profile"
               uri: "http://localhost:8085"
               predicates:
-                - "Path=/profile/**"
+                - "Path=/profile/**"    
+
+
+ eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/               
