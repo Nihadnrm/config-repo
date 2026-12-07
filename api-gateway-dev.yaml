@@ -7,28 +7,27 @@ spring:
       server:
         webflux:
           routes:
-            - id: "authentication"
-              uri: "http://localhost:8080"
+            - id: authentication
+              uri: http://localhost:8080
               predicates:
-                - "Path=/auth/**"
+                - Path=/auth/**
 
-            - id: "amount"
-              uri: "http://localhost:8081"
+            - id: amount
+              uri: http://localhost:8081
               predicates:
-                - "Path=/amount/**"
+                - Path=/amount/**
 
-            - id: "contact"
-              uri: "http://localhost:8086"
+            - id: contact
+              uri: http://localhost:8086
               predicates:
-                - "Path=/contact/**"
+                - Path=/contact/**
 
-            - id: "profile"
-              uri: "http://localhost:8085"
+            - id: profile
+              uri: http://localhost:8085
               predicates:
-                - "Path=/profile/**"    
+                - Path=/profile/**
 
-
- eureka:
+eureka:
   client:
     service-url:
-      defaultZone: http://localhost:8761/eureka/               
+      defaultZone: http://localhost:8761/eureka/
